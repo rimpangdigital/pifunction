@@ -27,7 +27,7 @@ Image_313D7E00_2100_763C_41B8_0A3813931570.url = skin/Image_313D7E00_2100_763C_4
 Image_313D7E00_2100_763C_41B8_0A3813931570_mobile.url = skin/Image_313D7E00_2100_763C_41B8_0A3813931570_mobile_en.png
 
 ### Multiline Text
-HTMLText_31E98873_2107_9ADD_41AD_5EC8A4C9080C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.564102564102564vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.56vh;font-family:Otama.ep;"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
+HTMLText_31E98873_2107_9ADD_41AD_5EC8A4C9080C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.5641025641025643vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.56vh;font-family:Otama.ep;"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
 HTMLText_31E98873_2107_9ADD_41AD_5EC8A4C9080C.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:3.9100000000000006vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.91vh;font-family:Otama.ep;"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
 
 ## Tour
