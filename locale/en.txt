@@ -1,0 +1,38 @@
+#: locale=en
+
+## Media
+
+### Title
+panorama_2DF6A30F_2103_8E45_4191_7D5A46E43F19.label = IMG_20261128_113414_00_173
+panorama_2A0FCB49_2103_BECC_417D_502F33E0545E.label = IMG_20261128_113445_00_174
+panorama_2A09029B_2103_8E4C_41AF_D23D4B638AF2.label = IMG_20261128_113516_00_175
+panorama_2A09AA22_2103_9E7C_41A7_0C3C7C8C3B51.label = IMG_20261128_114334_00_176
+panorama_2A08B25F_2103_8EC5_41C0_80A5237FBE90.label = IMG_20261128_114401_00_177
+panorama_2A08EA99_2100_7E4C_4191_3F036DD39459.label = IMG_20261128_114440_00_178
+panorama_2A085249_2100_8ECC_41B5_C05049232D08.label = IMG_20261128_114530_00_179
+panorama_2A0839DD_2100_9DC4_414D_5B326102AF2A.label = IMG_20261128_114556_00_180
+panorama_2A099195_2100_8A44_41A1_9CD0E5B01CEA.label = IMG_20261128_114629_00_181
+panorama_2A0849E2_2100_BDFF_419C_60F71C2194CD.label = IMG_20261128_114704_00_182
+panorama_2A09B2D5_2100_8FC4_41B5_E894AADF3236.label = IMG_20261128_114752_00_183
+panorama_2A085A96_2100_9E44_41BA_B830FA55C86E.label = IMG_20261128_114836_00_184
+
+## Skin
+
+### Button
+Button_313D2E00_2100_763C_41A7_1E0EA642F9F0.label = PANORAMA LIST
+Button_313D2E00_2100_763C_41A7_1E0EA642F9F0_mobile.label = PANORAMA LIST
+
+### Image
+Image_313D7E00_2100_763C_41B8_0A3813931570.url = skin/Image_313D7E00_2100_763C_41B8_0A3813931570_en.png
+Image_313D7E00_2100_763C_41B8_0A3813931570_mobile.url = skin/Image_313D7E00_2100_763C_41B8_0A3813931570_mobile_en.png
+
+### Multiline Text
+HTMLText_31E98873_2107_9ADD_41AD_5EC8A4C9080C_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:2.564102564102564vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:2.56vh;font-family:Otama.ep;"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
+HTMLText_31E98873_2107_9ADD_41AD_5EC8A4C9080C.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:3.9100000000000006vh;"><SPAN STYLE="display:inline-block; letter-spacing:0vh; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="font-size:3.91vh;font-family:Otama.ep;"><B>PANORAMA LIST/</B></SPAN></SPAN></DIV></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Function Hall PI
